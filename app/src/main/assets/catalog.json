@@ -5039,6 +5039,40 @@
           ]
         }
       ]
+    },
+    {
+      "id": "mewgenics",
+      "title": "Mewgenics",
+      "aliases": ["mewgenics android"],
+      "genre": "Estratégia",
+      "platform": "PC",
+      "variants": [
+        {
+          "id": "zwaetschge/mewgenics-android",
+          "repo": "zwaetschge/mewgenics-android",
+          "name": "Mewgenics Android",
+          "kind": "RECOMP",
+          "stage": "Jogável",
+          "setup": "MANUAL",
+          "channel": "STABLE",
+          "guide": "https://github.com/zwaetschge/mewgenics-android#build",
+          "requirements": "Android 10+, ARM64, OpenGL ES 3.1, cerca de 8 GB de RAM e 6 GB livres no aparelho. O build exige Docker e cerca de 20 GB livres no computador.",
+          "gameFiles": "Cópia própria da Steam com Mewgenics.exe na versão 1.1.21239 e resources.gpak. Confira o SHA-256 do executável no guia.",
+          "controller": "",
+          "evidence": [
+            "https://github.com/zwaetschge/mewgenics-android#status",
+            "https://github.com/zwaetschge/mewgenics-android#install-and-play"
+          ],
+          "checked": "2026-11-30",
+          "note": "O mantenedor documenta testes em Galaxy Tab S8 Ultra e Galaxy Z Fold8. Compatibilidade no Odin 2 Portal Pro desconhecida. O port exige build pessoal e oferece controles por toque.",
+          "upstream": "",
+          "filter": "",
+          "verifiedTag": "",
+          "verifiedAssets": [],
+          "packageId": "",
+          "abis": ["arm64-v8a"]
+        }
+      ]
     }
   ]
 }
