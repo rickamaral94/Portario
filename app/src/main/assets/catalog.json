@@ -5073,6 +5073,126 @@
           "abis": ["arm64-v8a"]
         }
       ]
+    },
+    {
+      "id": "final-fantasy-viii",
+      "title": "Final Fantasy VIII",
+      "aliases": [
+        "ff8"
+      ],
+      "genre": "RPG",
+      "platform": "PC",
+      "variants": [
+        {
+          "id": "bhuiyah/ff8-recomp-android",
+          "repo": "bhuiyah/ff8-recomp-android",
+          "name": "FF8Recomp",
+          "kind": "RECOMP",
+          "stage": "Jogável",
+          "setup": "EXTRA",
+          "channel": "STABLE",
+          "guide": "https://github.com/bhuiyah/ff8-recomp-android#readme",
+          "requirements": "ARM64, Vulkan ou OpenGL ES.",
+          "gameFiles": "Edição Steam de 2013 ou Remastered, em inglês e sem patches.",
+          "controller": "yes",
+          "evidence": [
+            "https://github.com/bhuiyah/ff8-recomp-android#readme",
+            "https://github.com/bhuiyah/ff8-recomp-android/releases/tag/v0.4.9"
+          ],
+          "checked": "2026-12-02",
+          "note": "Compatibilidade física no Odin 2 Portal Pro desconhecida.",
+          "upstream": "",
+          "filter": "FF8Recomp-",
+          "verifiedTag": "v0.4.9",
+          "verifiedAssets": [
+            "FF8Recomp-0.4.9.apk"
+          ],
+          "packageId": "",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-ix",
+      "title": "Final Fantasy IX",
+      "aliases": [
+        "ff9"
+      ],
+      "genre": "RPG",
+      "platform": "PC",
+      "variants": [
+        {
+          "id": "bhuiyah/ff9-recomp-android",
+          "repo": "bhuiyah/ff9-recomp-android",
+          "name": "FF9Recomp",
+          "kind": "ENGINE",
+          "stage": "Jogável",
+          "setup": "EXTRA",
+          "channel": "STABLE",
+          "guide": "https://github.com/bhuiyah/ff9-recomp-android#readme",
+          "requirements": "ARM64. Usa .NET 8 Mono e engine própria com Memoria.",
+          "gameFiles": "Arquivos da edição PC da Steam, importados pelo launcher.",
+          "controller": "yes",
+          "evidence": [
+            "https://github.com/bhuiyah/ff9-recomp-android#readme",
+            "https://github.com/bhuiyah/ff9-recomp-android/releases/tag/v1.0.4"
+          ],
+          "checked": "2026-12-02",
+          "note": "Compatibilidade física no Odin 2 Portal Pro desconhecida.",
+          "upstream": "",
+          "filter": "FF9Recomp-",
+          "verifiedTag": "v1.0.4",
+          "verifiedAssets": [
+            "FF9Recomp-1.0.4.apk"
+          ],
+          "packageId": "",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-simpsons-game",
+      "title": "The Simpsons Game",
+      "aliases": [
+        "simpsons 2007"
+      ],
+      "genre": "Ação",
+      "platform": "Xbox 360",
+      "variants": [
+        {
+          "id": "yestermester/thesimpsonsgamerecomp",
+          "repo": "YesterMester/TheSimpsonsGameRecomp",
+          "name": "The Simpsons Game Recompiled",
+          "kind": "RECOMP",
+          "stage": "Prévia experimental",
+          "setup": "EXTRA",
+          "channel": "STABLE",
+          "guide": "https://github.com/YesterMester/TheSimpsonsGameRecomp#readme",
+          "requirements": "Android 10+, ARM64 e Vulkan 1.1.",
+          "gameFiles": "ISO da cópia própria de Xbox 360 ou pasta extraída, conforme o guia.",
+          "controller": "",
+          "evidence": [
+            "https://github.com/YesterMester/TheSimpsonsGameRecomp#readme",
+            "https://github.com/YesterMester/TheSimpsonsGameRecomp/releases/tag/v0.0.7.1"
+          ],
+          "checked": "2026-12-02",
+          "note": "Compatibilidade física no Odin 2 Portal Pro desconhecida.",
+          "upstream": "",
+          "filter": "Android-arm64.apk",
+          "verifiedTag": "v0.0.7.1",
+          "verifiedAssets": [
+            "TheSimpsonsGame-Recompiled-Android-arm64.apk"
+          ],
+          "packageId": "",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
     }
   ]
 }
