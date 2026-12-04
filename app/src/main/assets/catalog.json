@@ -5193,6 +5193,48 @@
           ]
         }
       ]
+    },
+    {
+      "id": "diablo-iii",
+      "title": "Diablo III: Eternal Collection",
+      "aliases": [
+        "diablo 3",
+        "diablo iii mobile"
+      ],
+      "genre": "RPG",
+      "platform": "Switch",
+      "variants": [
+        {
+          "id": "desm0nt/diablo3-port",
+          "repo": "Desm0nt/diablo3-port",
+          "name": "Diablo III Mobile",
+          "kind": "SOURCE",
+          "stage": "Experimental",
+          "setup": "MANUAL",
+          "channel": "STABLE",
+          "guide": "https://github.com/Desm0nt/diablo3-port#readme",
+          "requirements": "ARM64 e Vulkan. APK padrão para Android 12+. APK alternativo do mantenedor para Android 10 e 11.",
+          "gameFiles": "Cópia própria de Diablo III: Eternal Collection para Switch com patch 2.7.7 (v1441792). O preparo dos dados é feito no PC pelo guia.",
+          "controller": "yes",
+          "evidence": [
+            "https://github.com/Desm0nt/diablo3-port#readme",
+            "https://github.com/Desm0nt/diablo3-port/releases/tag/v0.2.27"
+          ],
+          "checked": "2026-12-04",
+          "note": "Executa o código ARM64 original com serviços do Switch reimplementados. A v0.2.27 corrige artefatos gráficos no Adreno 740 relatados no OnePlus 12R. Compatibilidade no Odin 2 Portal Pro desconhecida.",
+          "upstream": "",
+          "filter": "",
+          "verifiedTag": "v0.2.27",
+          "verifiedAssets": [
+            "Diablo3-Mobile-v0.2.27-arm64.apk",
+            "Diablo3-Mobile-v0.2.27-arm64-android10.apk"
+          ],
+          "packageId": "",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
     }
   ]
 }
