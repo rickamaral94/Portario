@@ -5235,6 +5235,47 @@
           ]
         }
       ]
+    },
+    {
+      "id": "skyrim-2011",
+      "title": "The Elder Scrolls V: Skyrim",
+      "aliases": [
+        "skyrim",
+        "tesv"
+      ],
+      "genre": "RPG",
+      "platform": "PC",
+      "variants": [
+        {
+          "id": "ttom795/skyrim_android",
+          "repo": "ttom795/Skyrim_Android",
+          "name": "Skyrim Android",
+          "kind": "RECOMP",
+          "stage": "Experimental",
+          "setup": "EXTRA",
+          "channel": "STABLE",
+          "guide": "https://github.com/ttom795/Skyrim_Android#readme",
+          "requirements": "APK 0.50.8: Android 10+, ARM64 e OpenGL ES 3.0+. Reserve cerca de 7 GB para os dados, conforme o guia.",
+          "gameFiles": "Instalação própria da edição PC de 2011, com TESV.exe 1.9.32.0.8 e os arquivos listados no guia. A Special Edition é incompatível.",
+          "controller": "yes",
+          "evidence": [
+            "https://github.com/ttom795/Skyrim_Android#readme",
+            "https://github.com/ttom795/Skyrim_Android/releases/tag/0.50.8"
+          ],
+          "checked": "2026-12-07",
+          "note": "Os requisitos do APK acima seguem as notas da release. O README também descreve um build com Vulkan. Compatibilidade física no Odin 2 Portal Pro desconhecida.",
+          "upstream": "",
+          "filter": "Skyrim-",
+          "verifiedTag": "0.50.8",
+          "verifiedAssets": [
+            "Skyrim-0.50.8.apk"
+          ],
+          "packageId": "",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
     }
   ]
 }
