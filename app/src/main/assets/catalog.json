@@ -5276,6 +5276,47 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cyberpunk-2077",
+      "title": "Cyberpunk 2077",
+      "aliases": [
+        "cyport",
+        "cyberpunk"
+      ],
+      "genre": "RPG",
+      "platform": "macOS",
+      "variants": [
+        {
+          "id": "k1raqu/cyport-android",
+          "repo": "K1rAQu/CyPort-Android",
+          "name": "CyPort Android",
+          "kind": "SOURCE",
+          "stage": "Experimental",
+          "setup": "EXTRA",
+          "channel": "STABLE",
+          "guide": "https://github.com/K1rAQu/CyPort-Android#install-and-run",
+          "requirements": "Android 12+, ARM64, GPU Adreno com Vulkan como referência e espaço para o jogo e o cache. O mantenedor documenta testes com 12 GB de RAM.",
+          "gameFiles": "Cópia própria do Cyberpunk 2077 para macOS (Apple Silicon), GOG 2.5. Copie a pasta instalada que contém Cyberpunk2077.app. Phantom Liberty é opcional.",
+          "controller": "",
+          "evidence": [
+            "https://github.com/K1rAQu/CyPort-Android#readme",
+            "https://github.com/K1rAQu/CyPort-Android/releases/tag/v0.1.298"
+          ],
+          "checked": "2026-12-09",
+          "note": "Variante padrão do APK. Compatibilidade física no Odin 2 Portal Pro desconhecida.",
+          "upstream": "",
+          "filter": "CyPort-Android-0.",
+          "verifiedTag": "v0.1.298",
+          "verifiedAssets": [
+            "CyPort-Android-0.1.298.apk"
+          ],
+          "packageId": "com.cyport.android",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
     }
   ]
 }
