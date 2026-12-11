@@ -5317,6 +5317,47 @@
           ]
         }
       ]
+    },
+    {
+      "id": "persona-5-royal",
+      "title": "Persona 5 Royal",
+      "aliases": [
+        "p5r",
+        "persona 5"
+      ],
+      "genre": "RPG",
+      "platform": "Switch",
+      "variants": [
+        {
+          "id": "brandon04gonzalez/p5r-android",
+          "repo": "Brandon04Gonzalez/p5r-android",
+          "name": "Persona 5 Royal Android",
+          "kind": "SOURCE",
+          "stage": "Experimental",
+          "setup": "EXTRA",
+          "channel": "STABLE",
+          "guide": "https://github.com/Brandon04Gonzalez/p5r-android#readme",
+          "requirements": "Android 10+, ARM64, Vulkan 1.1, 6 GB de RAM (8 GB recomendados).",
+          "gameFiles": "Cópia própria do jogo base de Switch v1.0.0, em NSP ou XCI, e chaves do próprio console. Regiões EUA, Europa, Japão e Ásia conforme o guia.",
+          "controller": "yes",
+          "evidence": [
+            "https://github.com/Brandon04Gonzalez/p5r-android#readme",
+            "https://github.com/Brandon04Gonzalez/p5r-android/releases/tag/v0.5.13"
+          ],
+          "checked": "2026-12-11",
+          "note": "Executa o código ARM64 original com serviços reimplementados. Inclui toque e controle físico. Compatibilidade física no Odin 2 Portal Pro desconhecida.",
+          "upstream": "",
+          "filter": "p5r.apk",
+          "verifiedTag": "v0.5.13",
+          "verifiedAssets": [
+            "p5r.apk"
+          ],
+          "packageId": "",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
     }
   ]
 }
