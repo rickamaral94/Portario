@@ -187,22 +187,25 @@
           "kind": "RECOMP",
           "stage": "Beta",
           "setup": "EXTRA",
-          "channel": "ALL",
-          "guide": "https://github.com/peiikai/LASRecomp#readme",
-          "requirements": "",
+          "channel": "STABLE",
+          "guide": "https://github.com/peiikai/LASRecomp/blob/main/docs/android.md",
+          "requirements": "Snapdragon 865 / Adreno 650 ou equivalente e 8 GB de RAM como referência para 720p. Consulte o guia sobre Vulkan e Turnip.",
           "gameFiles": "Dump da versão Switch de 2019. O guia informa versões e arquivos necessários.",
-          "controller": "",
+          "controller": "yes",
           "evidence": [
-            "https://github.com/peiikai/LASRecomp#readme",
-            "https://github.com/peiikai/LASRecomp/releases/tag/nightly"
+            "https://github.com/peiikai/LASRecomp/blob/main/docs/android.md",
+            "https://github.com/peiikai/LASRecomp/releases/tag/v0.6.1"
           ],
-          "checked": "2026-11-17",
-          "note": "",
+          "checked": "2026-11-27",
+          "note": "A versão regular publica APK Android e prepara o jogo no aparelho a partir dos arquivos extraídos pelo usuário. O nightly usa pacote separado. Compatibilidade no Odin 2 Portal Pro desconhecida.",
           "upstream": "",
-          "filter": "",
-          "verifiedTag": "nightly",
+          "filter": "-android.apk",
+          "verifiedTag": "v0.6.1",
           "verifiedAssets": [
-            "LAS.Recomp-nightly-202611171135-c2e7e27-android.apk"
+            "LAS.Recomp-v0.6.1-android.apk"
+          ],
+          "abis": [
+            "arm64-v8a"
           ]
         }
       ]
@@ -325,6 +328,32 @@
           "verifiedAssets": [
             "NFSU2-AndroidEvolved-v0.14.16-arm64.apk",
             "NFSU2-AndroidEvolved-v0.14.16-armeabi-v7a.apk"
+          ]
+        },
+        {
+          "id": "potatorecomp/underground-2-android",
+          "repo": "PotatoRecomp/Underground-2-Android",
+          "name": "Underground 2 Android · Xbox",
+          "kind": "RECOMP",
+          "stage": "Jogável",
+          "setup": "EXTRA",
+          "channel": "STABLE",
+          "guide": "https://github.com/PotatoRecomp/Underground-2-Android/releases/tag/v1.0.0",
+          "requirements": "Android 10+, ARM64 e Vulkan 1.1.",
+          "gameFiles": "Edição USA do Xbox original. Use a ISO própria ou default.xbe e a pasta NFSUNDER.",
+          "controller": "",
+          "evidence": [
+            "https://github.com/PotatoRecomp/Underground-2-Android/releases/tag/v1.0.0"
+          ],
+          "checked": "2026-11-27",
+          "note": "Variante do Xbox original. Usa arquivos diferentes da variante de PC. Compatibilidade no Odin 2 Portal Pro desconhecida.",
+          "filter": "Underground2-",
+          "verifiedTag": "v1.0.0",
+          "verifiedAssets": [
+            "Underground2-1.0.0.apk"
+          ],
+          "abis": [
+            "arm64-v8a"
           ]
         }
       ]
@@ -5003,6 +5032,325 @@
           "verifiedTag": "v1.2.1-hotfix",
           "verifiedAssets": [
             "basara2heroes-1.2.1-hotfix-android-arm64.apk"
+          ],
+          "packageId": "",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mewgenics",
+      "title": "Mewgenics",
+      "aliases": ["mewgenics android"],
+      "genre": "Estratégia",
+      "platform": "PC",
+      "variants": [
+        {
+          "id": "zwaetschge/mewgenics-android",
+          "repo": "zwaetschge/mewgenics-android",
+          "name": "Mewgenics Android",
+          "kind": "RECOMP",
+          "stage": "Jogável",
+          "setup": "MANUAL",
+          "channel": "STABLE",
+          "guide": "https://github.com/zwaetschge/mewgenics-android#build",
+          "requirements": "Android 10+, ARM64, OpenGL ES 3.1, cerca de 8 GB de RAM e 6 GB livres no aparelho. O build exige Docker e cerca de 20 GB livres no computador.",
+          "gameFiles": "Cópia própria da Steam com Mewgenics.exe na versão 1.1.21239 e resources.gpak. Confira o SHA-256 do executável no guia.",
+          "controller": "",
+          "evidence": [
+            "https://github.com/zwaetschge/mewgenics-android#status",
+            "https://github.com/zwaetschge/mewgenics-android#install-and-play"
+          ],
+          "checked": "2026-11-30",
+          "note": "O mantenedor documenta testes em Galaxy Tab S8 Ultra e Galaxy Z Fold8. Compatibilidade no Odin 2 Portal Pro desconhecida. O port exige build pessoal e oferece controles por toque.",
+          "upstream": "",
+          "filter": "",
+          "verifiedTag": "",
+          "verifiedAssets": [],
+          "packageId": "",
+          "abis": ["arm64-v8a"]
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-viii",
+      "title": "Final Fantasy VIII",
+      "aliases": [
+        "ff8"
+      ],
+      "genre": "RPG",
+      "platform": "PC",
+      "variants": [
+        {
+          "id": "bhuiyah/ff8-recomp-android",
+          "repo": "bhuiyah/ff8-recomp-android",
+          "name": "FF8Recomp",
+          "kind": "RECOMP",
+          "stage": "Jogável",
+          "setup": "EXTRA",
+          "channel": "STABLE",
+          "guide": "https://github.com/bhuiyah/ff8-recomp-android#readme",
+          "requirements": "ARM64, Vulkan ou OpenGL ES.",
+          "gameFiles": "Edição Steam de 2013 ou Remastered, em inglês e sem patches.",
+          "controller": "yes",
+          "evidence": [
+            "https://github.com/bhuiyah/ff8-recomp-android#readme",
+            "https://github.com/bhuiyah/ff8-recomp-android/releases/tag/v0.4.9"
+          ],
+          "checked": "2026-12-02",
+          "note": "Compatibilidade física no Odin 2 Portal Pro desconhecida.",
+          "upstream": "",
+          "filter": "FF8Recomp-",
+          "verifiedTag": "v0.4.9",
+          "verifiedAssets": [
+            "FF8Recomp-0.4.9.apk"
+          ],
+          "packageId": "",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "final-fantasy-ix",
+      "title": "Final Fantasy IX",
+      "aliases": [
+        "ff9"
+      ],
+      "genre": "RPG",
+      "platform": "PC",
+      "variants": [
+        {
+          "id": "bhuiyah/ff9-recomp-android",
+          "repo": "bhuiyah/ff9-recomp-android",
+          "name": "FF9Recomp",
+          "kind": "ENGINE",
+          "stage": "Jogável",
+          "setup": "EXTRA",
+          "channel": "STABLE",
+          "guide": "https://github.com/bhuiyah/ff9-recomp-android#readme",
+          "requirements": "ARM64. Usa .NET 8 Mono e engine própria com Memoria.",
+          "gameFiles": "Arquivos da edição PC da Steam, importados pelo launcher.",
+          "controller": "yes",
+          "evidence": [
+            "https://github.com/bhuiyah/ff9-recomp-android#readme",
+            "https://github.com/bhuiyah/ff9-recomp-android/releases/tag/v1.0.4"
+          ],
+          "checked": "2026-12-02",
+          "note": "Compatibilidade física no Odin 2 Portal Pro desconhecida.",
+          "upstream": "",
+          "filter": "FF9Recomp-",
+          "verifiedTag": "v1.0.4",
+          "verifiedAssets": [
+            "FF9Recomp-1.0.4.apk"
+          ],
+          "packageId": "",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-simpsons-game",
+      "title": "The Simpsons Game",
+      "aliases": [
+        "simpsons 2007"
+      ],
+      "genre": "Ação",
+      "platform": "Xbox 360",
+      "variants": [
+        {
+          "id": "yestermester/thesimpsonsgamerecomp",
+          "repo": "YesterMester/TheSimpsonsGameRecomp",
+          "name": "The Simpsons Game Recompiled",
+          "kind": "RECOMP",
+          "stage": "Prévia experimental",
+          "setup": "EXTRA",
+          "channel": "STABLE",
+          "guide": "https://github.com/YesterMester/TheSimpsonsGameRecomp#readme",
+          "requirements": "Android 10+, ARM64 e Vulkan 1.1.",
+          "gameFiles": "ISO da cópia própria de Xbox 360 ou pasta extraída, conforme o guia.",
+          "controller": "",
+          "evidence": [
+            "https://github.com/YesterMester/TheSimpsonsGameRecomp#readme",
+            "https://github.com/YesterMester/TheSimpsonsGameRecomp/releases/tag/v0.0.7.1"
+          ],
+          "checked": "2026-12-02",
+          "note": "Compatibilidade física no Odin 2 Portal Pro desconhecida.",
+          "upstream": "",
+          "filter": "Android-arm64.apk",
+          "verifiedTag": "v0.0.7.1",
+          "verifiedAssets": [
+            "TheSimpsonsGame-Recompiled-Android-arm64.apk"
+          ],
+          "packageId": "",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diablo-iii",
+      "title": "Diablo III: Eternal Collection",
+      "aliases": [
+        "diablo 3",
+        "diablo iii mobile"
+      ],
+      "genre": "RPG",
+      "platform": "Switch",
+      "variants": [
+        {
+          "id": "desm0nt/diablo3-port",
+          "repo": "Desm0nt/diablo3-port",
+          "name": "Diablo III Mobile",
+          "kind": "SOURCE",
+          "stage": "Experimental",
+          "setup": "MANUAL",
+          "channel": "STABLE",
+          "guide": "https://github.com/Desm0nt/diablo3-port#readme",
+          "requirements": "ARM64 e Vulkan. APK padrão para Android 12+. APK alternativo do mantenedor para Android 10 e 11.",
+          "gameFiles": "Cópia própria de Diablo III: Eternal Collection para Switch com patch 2.7.7 (v1441792). O preparo dos dados é feito no PC pelo guia.",
+          "controller": "yes",
+          "evidence": [
+            "https://github.com/Desm0nt/diablo3-port#readme",
+            "https://github.com/Desm0nt/diablo3-port/releases/tag/v0.2.27"
+          ],
+          "checked": "2026-12-04",
+          "note": "Executa o código ARM64 original com serviços do Switch reimplementados. A v0.2.27 corrige artefatos gráficos no Adreno 740 relatados no OnePlus 12R. Compatibilidade no Odin 2 Portal Pro desconhecida.",
+          "upstream": "",
+          "filter": "",
+          "verifiedTag": "v0.2.27",
+          "verifiedAssets": [
+            "Diablo3-Mobile-v0.2.27-arm64.apk",
+            "Diablo3-Mobile-v0.2.27-arm64-android10.apk"
+          ],
+          "packageId": "",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skyrim-2011",
+      "title": "The Elder Scrolls V: Skyrim",
+      "aliases": [
+        "skyrim",
+        "tesv"
+      ],
+      "genre": "RPG",
+      "platform": "PC",
+      "variants": [
+        {
+          "id": "ttom795/skyrim_android",
+          "repo": "ttom795/Skyrim_Android",
+          "name": "Skyrim Android",
+          "kind": "RECOMP",
+          "stage": "Experimental",
+          "setup": "EXTRA",
+          "channel": "STABLE",
+          "guide": "https://github.com/ttom795/Skyrim_Android#readme",
+          "requirements": "APK 0.50.8: Android 10+, ARM64 e OpenGL ES 3.0+. Reserve cerca de 7 GB para os dados, conforme o guia.",
+          "gameFiles": "Instalação própria da edição PC de 2011, com TESV.exe 1.9.32.0.8 e os arquivos listados no guia. A Special Edition é incompatível.",
+          "controller": "yes",
+          "evidence": [
+            "https://github.com/ttom795/Skyrim_Android#readme",
+            "https://github.com/ttom795/Skyrim_Android/releases/tag/0.50.8"
+          ],
+          "checked": "2026-12-07",
+          "note": "Os requisitos do APK acima seguem as notas da release. O README também descreve um build com Vulkan. Compatibilidade física no Odin 2 Portal Pro desconhecida.",
+          "upstream": "",
+          "filter": "Skyrim-",
+          "verifiedTag": "0.50.8",
+          "verifiedAssets": [
+            "Skyrim-0.50.8.apk"
+          ],
+          "packageId": "",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cyberpunk-2077",
+      "title": "Cyberpunk 2077",
+      "aliases": [
+        "cyport",
+        "cyberpunk"
+      ],
+      "genre": "RPG",
+      "platform": "macOS",
+      "variants": [
+        {
+          "id": "k1raqu/cyport-android",
+          "repo": "K1rAQu/CyPort-Android",
+          "name": "CyPort Android",
+          "kind": "SOURCE",
+          "stage": "Experimental",
+          "setup": "EXTRA",
+          "channel": "STABLE",
+          "guide": "https://github.com/K1rAQu/CyPort-Android#install-and-run",
+          "requirements": "Android 12+, ARM64, GPU Adreno com Vulkan como referência e espaço para o jogo e o cache. O mantenedor documenta testes com 12 GB de RAM.",
+          "gameFiles": "Cópia própria do Cyberpunk 2077 para macOS (Apple Silicon), GOG 2.5. Copie a pasta instalada que contém Cyberpunk2077.app. Phantom Liberty é opcional.",
+          "controller": "",
+          "evidence": [
+            "https://github.com/K1rAQu/CyPort-Android#readme",
+            "https://github.com/K1rAQu/CyPort-Android/releases/tag/v0.1.298"
+          ],
+          "checked": "2026-12-09",
+          "note": "Variante padrão do APK. Compatibilidade física no Odin 2 Portal Pro desconhecida.",
+          "upstream": "",
+          "filter": "CyPort-Android-0.",
+          "verifiedTag": "v0.1.298",
+          "verifiedAssets": [
+            "CyPort-Android-0.1.298.apk"
+          ],
+          "packageId": "com.cyport.android",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "persona-5-royal",
+      "title": "Persona 5 Royal",
+      "aliases": [
+        "p5r",
+        "persona 5"
+      ],
+      "genre": "RPG",
+      "platform": "Switch",
+      "variants": [
+        {
+          "id": "brandon04gonzalez/p5r-android",
+          "repo": "Brandon04Gonzalez/p5r-android",
+          "name": "Persona 5 Royal Android",
+          "kind": "SOURCE",
+          "stage": "Experimental",
+          "setup": "EXTRA",
+          "channel": "STABLE",
+          "guide": "https://github.com/Brandon04Gonzalez/p5r-android#readme",
+          "requirements": "Android 10+, ARM64, Vulkan 1.1, 6 GB de RAM (8 GB recomendados).",
+          "gameFiles": "Cópia própria do jogo base de Switch v1.0.0, em NSP ou XCI, e chaves do próprio console. Regiões EUA, Europa, Japão e Ásia conforme o guia.",
+          "controller": "yes",
+          "evidence": [
+            "https://github.com/Brandon04Gonzalez/p5r-android#readme",
+            "https://github.com/Brandon04Gonzalez/p5r-android/releases/tag/v0.5.13"
+          ],
+          "checked": "2026-12-11",
+          "note": "Executa o código ARM64 original com serviços reimplementados. Inclui toque e controle físico. Compatibilidade física no Odin 2 Portal Pro desconhecida.",
+          "upstream": "",
+          "filter": "p5r.apk",
+          "verifiedTag": "v0.5.13",
+          "verifiedAssets": [
+            "p5r.apk"
           ],
           "packageId": "",
           "abis": [
