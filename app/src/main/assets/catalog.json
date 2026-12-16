@@ -5399,6 +5399,45 @@
           ]
         }
       ]
+    },
+    {
+      "id": "halo-3",
+      "title": "Halo 3",
+      "aliases": [
+        "halo3"
+      ],
+      "genre": "Ação",
+      "platform": "Xbox 360",
+      "variants": [
+        {
+          "id": "jauidev/halo3recomp",
+          "repo": "Jauidev/halo3recomp",
+          "name": "Halo 3 Recomp",
+          "kind": "RECOMP",
+          "stage": "Experimental",
+          "setup": "EXTRA",
+          "channel": "STABLE",
+          "guide": "https://github.com/Jauidev/halo3recomp/releases/tag/v1.0.1",
+          "requirements": "Android 10+, ARM64 e Vulkan.",
+          "gameFiles": "ISO própria de Halo 3 para Xbox 360 ou pasta extraída do disco.",
+          "controller": "",
+          "evidence": [
+            "https://github.com/Jauidev/halo3recomp/releases/tag/v1.0.1"
+          ],
+          "checked": "2026-12-16",
+          "note": "O launcher importa os arquivos do disco. Compatibilidade física no Odin 2 Portal Pro desconhecida.",
+          "upstream": "",
+          "filter": "halo3recomp-",
+          "verifiedTag": "v1.0.1",
+          "verifiedAssets": [
+            "halo3recomp-1.0.1.apk"
+          ],
+          "packageId": "",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
     }
   ]
 }
