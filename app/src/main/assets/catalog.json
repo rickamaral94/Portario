@@ -5438,6 +5438,47 @@
           ]
         }
       ]
+    },
+    {
+      "id": "need-for-speed-iii-hot-pursuit",
+      "title": "Need for Speed III: Hot Pursuit",
+      "aliases": [
+        "nfs3",
+        "nfs iii hot pursuit"
+      ],
+      "genre": "Corrida",
+      "platform": "PC",
+      "variants": [
+        {
+          "id": "codepdbh/nfs3-hp-androidevolved",
+          "repo": "codepdbh/NFS3-HP-AndroidEvolved",
+          "name": "NFS3 HP Android Evolved",
+          "kind": "RECOMP",
+          "stage": "Jogável",
+          "setup": "EXTRA",
+          "channel": "STABLE",
+          "guide": "https://github.com/codepdbh/NFS3-HP-AndroidEvolved#instalación",
+          "requirements": "Android 8+, ARM64 e OpenGL ES 3.",
+          "gameFiles": "Cópia própria da edição PC com nfs3.exe, fedata e gamedata. O guia também exige os dados do Modern Patch 1.6.1.",
+          "controller": "yes",
+          "evidence": [
+            "https://github.com/codepdbh/NFS3-HP-AndroidEvolved#readme",
+            "https://github.com/codepdbh/NFS3-HP-AndroidEvolved/releases/tag/v0.3.2"
+          ],
+          "checked": "2026-12-18",
+          "note": "O mantenedor documenta testes em Galaxy S25 Ultra e Redmi Note 8. Compatibilidade física no Odin 2 Portal Pro desconhecida.",
+          "upstream": "motor-dev/nfs-recompiled",
+          "filter": "arm64",
+          "verifiedTag": "v0.3.2",
+          "verifiedAssets": [
+            "NFS3-HP-AndroidEvolved-v0.3.2-arm64.apk"
+          ],
+          "packageId": "",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
     }
   ]
 }
