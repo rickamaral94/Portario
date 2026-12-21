@@ -5479,6 +5479,47 @@
           ]
         }
       ]
+    },
+    {
+      "id": "infamous-2",
+      "title": "inFAMOUS 2",
+      "aliases": [
+        "infamous2",
+        "new marais"
+      ],
+      "genre": "Ação",
+      "platform": "PS3",
+      "variants": [
+        {
+          "id": "s7oth/new-marais-recomp-android",
+          "repo": "s7oth/new-marais-recomp-android",
+          "name": "New Marais Recomp",
+          "kind": "RECOMP",
+          "stage": "Experimental",
+          "setup": "EXTRA",
+          "channel": "STABLE",
+          "guide": "https://github.com/s7oth/new-marais-recomp-android/blob/main/INSTALL_ANDROID.md",
+          "requirements": "Android 10+, ARM64, Vulkan 1.1+, 8 GB de RAM e cerca de 18 GB livres. O mantenedor recomenda Snapdragon 8 Gen 2 ou superior e documenta um perfil para Adreno 740.",
+          "gameFiles": "Cópia própria de inFAMOUS 2 v1.04 para PS3 e três módulos de firmware do próprio console. É necessário compilar o módulo ARM64 do jogo no PC ou no Android via Termux.",
+          "controller": "yes",
+          "evidence": [
+            "https://github.com/s7oth/new-marais-recomp-android#readme",
+            "https://github.com/s7oth/new-marais-recomp-android/releases/tag/v0.6.4"
+          ],
+          "checked": "2026-12-21",
+          "note": "O APK contém a engine. O mantenedor relata testes no Odin 3. Compatibilidade física no Odin 2 Portal Pro desconhecida.",
+          "upstream": "",
+          "filter": "NewMaraisRecomp-",
+          "verifiedTag": "v0.6.4",
+          "verifiedAssets": [
+            "NewMaraisRecomp-v0.6.4-arm64.apk"
+          ],
+          "packageId": "org.newmarais.recomp",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
     }
   ]
 }
