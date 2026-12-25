@@ -5561,6 +5561,47 @@
           ]
         }
       ]
+    },
+    {
+      "id": "mega-man-legends",
+      "title": "Mega Man Legends",
+      "aliases": [
+        "rockman dash",
+        "mml"
+      ],
+      "genre": "Aventura",
+      "platform": "PlayStation",
+      "variants": [
+        {
+          "id": "chuddiethepooh/mega-man-legends-recomp",
+          "repo": "ChuddieThePooh/mega-man-legends-recomp",
+          "name": "Mega Man Legends Recomp",
+          "kind": "RECOMP",
+          "stage": "Jogável",
+          "setup": "EXTRA",
+          "channel": "ALL",
+          "guide": "https://github.com/ChuddieThePooh/mega-man-legends-recomp/blob/v27/README.md#install",
+          "requirements": "Android 8+ e ARM64.",
+          "gameFiles": "Disco próprio da edição americana de PlayStation (SLUS-00603), com o arquivo CUE e as duas faixas BIN.",
+          "controller": "yes",
+          "evidence": [
+            "https://github.com/ChuddieThePooh/mega-man-legends-recomp/blob/v27/README.md",
+            "https://github.com/ChuddieThePooh/mega-man-legends-recomp/releases/tag/v27"
+          ],
+          "checked": "2026-12-25",
+          "note": "O mantenedor documenta suporte aos controles e à segunda tela do AYN Thor. Compatibilidade física no Odin 2 Portal Pro desconhecida.",
+          "upstream": "CoastRedWood/mega-man-legends-decomp",
+          "filter": "public-signed",
+          "verifiedTag": "v27",
+          "verifiedAssets": [
+            "mega-man-legends-recomp-v27-public-signed.apk"
+          ],
+          "packageId": "",
+          "abis": [
+            "arm64-v8a"
+          ]
+        }
+      ]
     }
   ]
 }
